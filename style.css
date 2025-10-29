@@ -1,0 +1,32 @@
+body {
+    font-family:Arial;
+    background:#eef2f6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.player {
+    background:white;
+    padding:18px;
+    border-radius:8px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.06);width:420px;
+    text-align:center;
+}
+
+.controls button {
+    padding:10px 14px;
+    margin:6px;
+    border-radius:6px;
+    border:none;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+}
+
+#progress {
+    width:100%;
+    margin-top:10px;
+}
